@@ -42,7 +42,6 @@ aspnetcdn.com
 assets-yammer.com
 atom.io
 aurora-customization-usw2.lithium.com
-auth.gfx.ms
 auth.microsoft.com
 autologon.microsoftazuread-sso.com
 az764295.vo.msecnd.net
@@ -1010,7 +1009,6 @@ yammerusercontent.com
 20.20.32.0/19
 20.190.128.0/18
 20.231.128.0/19
-23.103.160.0/20
 40.92.0.0/15
 40.96.0.0/13
 40.104.0.0/15
@@ -1029,7 +1027,7 @@ yammerusercontent.com
 150.171.32.0/22
 150.171.40.0/22
 204.79.197.215/32
-2603:1006::/40
+2603:1006::/36
 2603:1006:1400::/40
 2603:1006:2000::/48
 2603:1007:200::/48

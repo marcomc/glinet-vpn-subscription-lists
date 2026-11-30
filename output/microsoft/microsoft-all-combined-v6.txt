@@ -42,7 +42,6 @@ aspnetcdn.com
 assets-yammer.com
 atom.io
 aurora-customization-usw2.lithium.com
-auth.gfx.ms
 auth.microsoft.com
 autologon.microsoftazuread-sso.com
 az764295.vo.msecnd.net
@@ -998,7 +997,7 @@ xboxstudios.com
 xbx.lv
 yammer.com
 yammerusercontent.com
-2603:1006::/40
+2603:1006::/36
 2603:1006:1400::/40
 2603:1006:2000::/48
 2603:1007:200::/48
