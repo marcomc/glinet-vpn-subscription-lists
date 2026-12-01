@@ -88,6 +88,7 @@ apple-store.cn
 apple-store.net
 apple-store.wang
 apple-studies.com
+apple-support.akadns.net
 apple-tv-plus-press.apple.com
 apple-usa.net
 apple-watch.com.ru
@@ -121,6 +122,7 @@ apple.com.cn
 apple.com.co
 apple.com.de
 apple.com.do
+apple.com.edgekey.net
 apple.com.gr
 apple.com.gy
 apple.com.jm
@@ -753,6 +755,7 @@ casquesbeatsaudio.com
 catalina.hk
 cdn-apple-mapkit.com
 cdn-apple.com
+cdn-apple.com.akadns.net
 cdn-cn.apple-mapkit.com
 cdn-cn1.apple-mapkit.com
 cdn-cn2.apple-mapkit.com
@@ -847,7 +850,6 @@ cmhalq.com
 cn-smp-paymentservices.apple.com
 cnshopin.com
 communities.apple.com
-configuration-lb.ls-apple.com.akadns.net
 configuration.apple.com
 configuration.apple.com.akadns.net
 configuration.ls.apple.com
@@ -1099,7 +1101,9 @@ icloud-isupport.com
 icloud-sandbox.com
 icloud.ch
 icloud.com
+icloud.com.akadns.net
 icloud.com.cn
+icloud.com.edgekey.net
 icloud.de
 icloud.ee
 icloud.fi
@@ -1374,6 +1378,7 @@ lojaiphone.com.br
 lookup-api.apple.com.edgekey.net
 lovebeatsdr.com
 lovemarca.com
+ls-apple.com.akadns.net
 ls.apple.com.edgesuite.net
 luckyissue.com
 lyzsxx.com
@@ -1560,6 +1565,7 @@ onlyiphone5case.com
 onsalekey.com
 onsaletrend.com
 organicfruitapps.com
+origin-apple.com.akadns.net
 oscdn.apple.com
 oscdn.origin-apple.com.akadns.net
 osrecovery.apple.com
@@ -1773,7 +1779,6 @@ worldcoinpay.com
 wpewebkit.org
 wuxiapple.com
 wwapple.net
-www-cdn.icloud.com.akadns.net
 www-sms-apple.com
 www.apple.com
 www.apple.com.edgekey.net
