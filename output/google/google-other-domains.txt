@@ -219,6 +219,7 @@ docs.new
 doubleclick-cn.net
 doubleclick.cn
 doubleclick.com
+doubleclick.ne.jp
 download.mlcc.google.com
 download.tensorflow.google.com
 episodic.com
